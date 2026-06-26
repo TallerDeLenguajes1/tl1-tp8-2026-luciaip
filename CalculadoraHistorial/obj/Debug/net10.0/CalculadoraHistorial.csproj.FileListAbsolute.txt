@@ -1,0 +1,14 @@
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\obj\Debug\net10.0\CalculadoraHistorial.GeneratedMSBuildEditorConfig.editorconfig
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\obj\Debug\net10.0\CalculadoraHistorial.AssemblyInfoInputs.cache
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\obj\Debug\net10.0\CalculadoraHistorial.AssemblyInfo.cs
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\obj\Debug\net10.0\CalculadoraHistorial.csproj.CoreCompileInputs.cache
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\bin\Debug\net10.0\CalculadoraHistorial.exe
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\bin\Debug\net10.0\CalculadoraHistorial.deps.json
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\bin\Debug\net10.0\CalculadoraHistorial.runtimeconfig.json
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\bin\Debug\net10.0\CalculadoraHistorial.dll
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\bin\Debug\net10.0\CalculadoraHistorial.pdb
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\obj\Debug\net10.0\CalculadoraHistorial.dll
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\obj\Debug\net10.0\refint\CalculadoraHistorial.dll
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\obj\Debug\net10.0\CalculadoraHistorial.pdb
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\obj\Debug\net10.0\CalculadoraHistorial.genruntimeconfig.cache
+C:\lucia\3eranio\taller_1\tl1-tp8-2026-luciaip\CalculadoraHistorial\obj\Debug\net10.0\ref\CalculadoraHistorial.dll
